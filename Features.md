@@ -20,4 +20,4 @@ Available Tag functions: Get/Set/Reset/Invert Bit, Read/Write Byte, WORD, DWORD,
 
 At this moment project contains two connection drivers (application allows you to connect to max. 5 devices simultaneously):<br />
 * SHM - Shared Memory based driver for running system together with control program on one machine. Driver contains additional libraries for C and C++ based control program.
-* Modbus TCP/RTU - based on libmodbus library.
+* Modbus TCP/RTU - based on [libmodbus](https://libmodbus.org/) library.
