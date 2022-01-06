@@ -1,6 +1,6 @@
 The project gives the possibility to create web based interfaces that control external device (electronic device or PLC).<br />
 You can create a simple alarm system, store process values into the database, call the bash script assigned to the tag and modify the process data of the device.<br />
-To create an HMI interface, you need to modify the web part of the project. Modification of the program requires knowledge of html, java script and php/Symfony 4.<br/>
+To create an HMI interface, you need to modify the web part of the project. Modification of the program requires knowledge of html, java script and php/Symfony 5.<br/>
 
 The software includes the following functions:<br/>
 * Dashboard - contains information about the running services, threads. From here you can start and stop main service.

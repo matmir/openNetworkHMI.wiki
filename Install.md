@@ -3,7 +3,7 @@ System requirements:
 * [libmodbus](https://github.com/stephane/libmodbus)
 * libmariadb-dev
 * [googletest](https://github.com/google/googletest)
-* [LAMP](http://www.google.com/search?q=lamp+stack) stack (apache2, php7.4, mariaDB)
+* [LAMP](http://www.google.com/search?q=lamp+stack) stack (apache2, php8.1, mariaDB)
 * [Composer](https://getcomposer.org/)
 
 Clone repository<br />

@@ -1,6 +1,6 @@
 The project is based on two main components:<br />
 * Service application (written in C++) that runs in the background - responsible for connecting with external controller, read/write data from/into it and provide additional functions like data logging, alarm system or script system.
-* Web application (written in php, based on Symfony 4 framework) - responsible for managing system functions, interaction with user and communication with service app.<br />
+* Web application (written in php, based on Symfony 5 framework) - responsible for managing system functions, interaction with user and communication with service app.<br />
 
 Web application provides to the user HTML page with data received from the service app and dynamic controls containing special functions (read/write Tag values). Communication between the web application and the service application is based on query/response mechanism.<br />
 
